@@ -109,9 +109,100 @@
         </div>
     </main>
 
-    <footer>
-        <div class="wrapper" style="text-align: center; padding-block: 3rem; border-top: 1px solid rgba(214, 184, 168, 0.14); color: var(--c-muted); font-size: 0.875rem;">
-            <p>&copy; 2026 joyy_dev. Built with Flutter passion and clean design.</p>
+    <footer class="site-footer">
+        <div class="wrapper">
+            <div class="site-footer__top">
+                <!-- Left: Brand Identity & Quick Actions -->
+                <div class="site-footer__brand">
+                    <a href="../../index.html" class="site-footer__logo-lockup" aria-label="joyy_dev homepage">
+                        <span class="site-footer__symbol" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
+                                <path d="M25 18 L13 32 L25 46" stroke="#F4F2EC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M39 18 L51 32 L39 46" stroke="#F4F2EC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <rect x="29" y="28.5" width="6" height="7" rx="1.8" fill="#E4C17B"/>
+                            </svg>
+                        </span>
+                        <span class="site-footer__brand-text">
+                            <span class="site-footer__brand-name">joyy<span class="site-footer__brand-underscore">_</span>dev</span>
+                            <span class="site-footer__brand-sub">Flutter &amp; Mobile UI</span>
+                        </span>
+                    </a>
+
+                    <p class="site-footer__bio">
+                        Flutter applications, mobile interfaces, and thoughtful user flows built from concept to launch with clean architecture.
+                    </p>
+
+                    <div class="site-footer__pills">
+                        <a href="../../contact.html" class="site-footer__pill">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            <span>Start a project</span>
+                        </a>
+                        <a href="../../assets/files/resume.pdf" download class="site-footer__pill">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="12" y1="18" x2="12" y2="12"></line>
+                                <polyline points="9 15 12 18 15 15"></polyline>
+                            </svg>
+                            <span>Download resume</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 1: Navigation -->
+                <div class="site-footer__col">
+                    <h3 class="site-footer__heading">Explore</h3>
+                    <ul class="site-footer__list">
+                        <li><a href="../../index.html" class="site-footer__link">Home</a></li>
+                        <li><a href="../../projects/index.html" class="site-footer__link">Projects</a></li>
+                        <li><a href="../../about.html" class="site-footer__link">About</a></li>
+                        <li><a href="../../blog/index.html" class="site-footer__link">Blog</a></li>
+                        <li><a href="../../contact.html" class="site-footer__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Projects -->
+                <div class="site-footer__col">
+                    <h3 class="site-footer__heading">Projects</h3>
+                    <ul class="site-footer__list">
+                        <li><a href="../../projects/index.html" class="site-footer__link">All Projects</a></li>
+                        <li><a href="../../projects/localfixers.html" class="site-footer__link">LocalFixers</a></li>
+                        <li><a href="../../projects/workout-tracker.html" class="site-footer__link">Workout Tracker</a></li>
+                        <li><a href="../../projects/tixora.html" class="site-footer__link">Tixora</a></li>
+                        <li><a href="../../projects/taskify.html" class="site-footer__link">Taskify</a></li>
+                        <li><a href="../../projects/gs-analyzer.html" class="site-footer__link">GS Analyzer</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Writing -->
+                <div class="site-footer__col">
+                    <h3 class="site-footer__heading">Writing</h3>
+                    <ul class="site-footer__list">
+                        <li><a href="../../blog/index.html" class="site-footer__link">All Articles</a></li>
+                        <li><a href="../../blog/flutter-project-structure/index.html" class="site-footer__link">Flutter Structure</a></li>
+                        <li><a href="../../blog/flutter-state-management/index.html" class="site-footer__link">State Management</a></li>
+                        <li><a href="../../blog/lessons-from-building-taskify/index.html" class="site-footer__link">Taskify Lessons</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Connect -->
+                <div class="site-footer__col">
+                    <h3 class="site-footer__heading">Connect</h3>
+                    <ul class="site-footer__list">
+                        <li><a href="../../contact.html" class="site-footer__link">Let's Connect</a></li>
+                        <li><a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="site-footer__link">GitHub</a></li>
+                        <li><a href="mailto:joyceava874@gmail.com" class="site-footer__link">Email Joyce</a></li>
+                        <li><a href="../../assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">Resume (PDF)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="site-footer__bottom">
+                <p>&copy; 2026 joyy_dev. All rights reserved.</p>
+                <p class="site-footer__note">Built with Flutter passion, clean code, and intentional mobile UI.</p>
+            </div>
         </div>
     </footer>
 </body>
