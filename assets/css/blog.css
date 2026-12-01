@@ -30,8 +30,10 @@
 }
 
 .blog-card {
-  background: linear-gradient(145deg, rgba(11, 16, 51, 0.8) 0%, rgba(4, 5, 32, 0.9) 100%);
-  border: 1px solid rgba(168, 154, 255, 0.16);
+  background: linear-gradient(145deg, rgba(48, 16, 10, 0.72) 0%, rgba(30, 8, 3, 0.82) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(214, 184, 168, 0.16);
   border-radius: 16px;
   overflow: hidden;
   display: flex;
@@ -41,14 +43,14 @@
 
 .blog-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(123, 231, 223, 0.4);
-  box-shadow: 0 16px 36px rgba(4, 5, 32, 0.8), 0 0 20px rgba(123, 231, 223, 0.15);
+  border-color: rgba(228, 193, 123, 0.4);
+  box-shadow: 0 16px 36px rgba(14, 3, 1, 0.7), 0 0 20px rgba(228, 193, 123, 0.12);
 }
 
 .blog-card__media {
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #0d1238;
+  background: #1c0703;
   overflow: hidden;
 }
 
@@ -144,7 +146,7 @@
   display: inline-block;
   padding: 0.3rem 0.8rem;
   border-radius: 9999px;
-  background: rgba(123, 231, 223, 0.12);
+  background: rgba(228, 193, 123, 0.12);
   color: var(--c-accent);
   font-size: 0.85rem;
   font-weight: 600;
@@ -167,14 +169,14 @@
   color: var(--c-muted);
   font-size: 0.95rem;
   padding-block: 1rem;
-  border-block: 1px solid rgba(168, 154, 255, 0.15);
+  border-block: 1px solid rgba(214, 184, 168, 0.16);
   margin-block: 1.5rem 2rem;
 }
 
 .article-hero-img {
   width: 100%;
   border-radius: 16px;
-  border: 1px solid rgba(168, 154, 255, 0.2);
+  border: 1px solid rgba(214, 184, 168, 0.22);
   margin-block-end: 2.5rem;
 }
 
@@ -212,8 +214,8 @@
 }
 
 .article-content pre {
-  background: #06091f;
-  border: 1px solid rgba(168, 154, 255, 0.2);
+  background: rgba(24, 6, 2, 0.88);
+  border: 1px solid rgba(214, 184, 168, 0.22);
   border-radius: 12px;
   padding: 1.25rem;
   overflow-x: auto;
@@ -221,11 +223,11 @@
   font-size: 0.95rem;
   line-height: 1.5;
   margin-block: 1.5rem 2rem;
-  color: #7be7df;
+  color: var(--c-accent);
 }
 
 .article-content code:not(pre code) {
-  background: rgba(168, 154, 255, 0.15);
+  background: rgba(214, 184, 168, 0.14);
   color: var(--c-accent);
   padding: 0.2rem 0.4rem;
   border-radius: 4px;
@@ -235,7 +237,7 @@
 .article-callout {
   padding: 1.5rem;
   border-radius: 12px;
-  background: rgba(123, 231, 223, 0.08);
+  background: rgba(228, 193, 123, 0.08);
   border-left: 4px solid var(--c-accent);
   margin-block: 2rem;
   color: var(--c-text);

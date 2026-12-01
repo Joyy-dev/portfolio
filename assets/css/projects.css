@@ -33,8 +33,10 @@
 .projects-filter__btn {
   padding: 0.5rem 1.25rem;
   border-radius: 9999px;
-  background: rgba(168, 154, 255, 0.08);
-  border: 1px solid rgba(168, 154, 255, 0.2);
+  background: rgba(46, 15, 9, 0.58);
+  border: 1px solid rgba(214, 184, 168, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   color: var(--c-muted);
   font-family: inherit;
   font-size: 0.875rem;
@@ -48,7 +50,7 @@
   background: var(--c-accent);
   color: var(--c-background);
   border-color: var(--c-accent);
-  box-shadow: 0 0 16px rgba(123, 231, 223, 0.35);
+  box-shadow: 0 0 16px rgba(228, 193, 123, 0.3);
 }
 
 /* Projects Grid */
@@ -60,8 +62,10 @@
 }
 
 .project-card {
-  background: linear-gradient(145deg, rgba(11, 16, 51, 0.8) 0%, rgba(4, 5, 32, 0.9) 100%);
-  border: 1px solid rgba(168, 154, 255, 0.16);
+  background: linear-gradient(145deg, rgba(48, 16, 10, 0.72) 0%, rgba(30, 8, 3, 0.82) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(214, 184, 168, 0.16);
   border-radius: 16px;
   overflow: hidden;
   display: flex;
@@ -71,15 +75,15 @@
 
 .project-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(123, 231, 223, 0.4);
-  box-shadow: 0 16px 36px rgba(4, 5, 32, 0.8), 0 0 20px rgba(123, 231, 223, 0.15);
+  border-color: rgba(228, 193, 123, 0.4);
+  box-shadow: 0 16px 36px rgba(14, 3, 1, 0.7), 0 0 20px rgba(228, 193, 123, 0.12);
 }
 
 .project-card__media {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #0d1238;
+  background: #1c0703;
   overflow: hidden;
 }
 
@@ -113,9 +117,9 @@
   font-weight: 600;
   padding: 0.2rem 0.6rem;
   border-radius: 4px;
-  background: rgba(123, 231, 223, 0.12);
+  background: rgba(228, 193, 123, 0.12);
   color: var(--c-accent);
-  border: 1px solid rgba(123, 231, 223, 0.25);
+  border: 1px solid rgba(228, 193, 123, 0.28);
 }
 
 .project-card__title {
@@ -177,7 +181,7 @@
   display: inline-block;
   padding: 0.3rem 0.8rem;
   border-radius: 9999px;
-  background: rgba(123, 231, 223, 0.12);
+  background: rgba(228, 193, 123, 0.12);
   color: var(--c-accent);
   font-size: 0.85rem;
   font-weight: 600;
@@ -203,8 +207,10 @@
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 1.5rem;
   padding: 1.5rem;
-  background: rgba(168, 154, 255, 0.06);
-  border: 1px solid rgba(168, 154, 255, 0.15);
+  background: rgba(46, 15, 9, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(214, 184, 168, 0.18);
   border-radius: 12px;
   margin-block: 2rem;
 }
@@ -225,7 +231,7 @@
 .case-study__hero-img {
   width: 100%;
   border-radius: 16px;
-  border: 1px solid rgba(168, 154, 255, 0.2);
+  border: 1px solid rgba(214, 184, 168, 0.22);
   margin-block: 2rem;
 }
 

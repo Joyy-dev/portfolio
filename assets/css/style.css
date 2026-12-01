@@ -34,32 +34,27 @@
     }
   }
 
-  /* Color tokens */
+  /* Color tokens - aligned with the deep mahogany & warm silk background */
   :root {
-    --c-main-bg: linear-gradient(180deg, #040520 0%, #0B1033 100%);
-    --c-header-bg: radial-gradient(
-        ellipse at 0% 100%,
-        rgba(155, 35, 170, 0.45) 0%,
-        transparent 40%
-      ),
-      radial-gradient(
-        ellipse at 100% 100%,
-        rgba(100, 20, 130, 0.35) 0%,
-        transparent 40%
-      ),
-      linear-gradient(
+    --c-main-bg: #260903;
+    --c-header-bg: linear-gradient(
         110deg,
-        #10051b 0%,
-        #050817 50%,
-        #030616 100%
+        rgba(38, 9, 3, 0.84) 0%,
+        rgba(48, 14, 7, 0.80) 50%,
+        rgba(32, 7, 2, 0.86) 100%
       );
-    --c-background: #040520;
-    --c-panel: #0B1033;
-    --c-accent: #7BE7DF;
-    --c-secondary: #A89AFF;
+    --c-background: #260903;
+    --c-bg-deep: #190502;
+    --c-panel: #341109;
+    --c-surface: rgba(46, 15, 9, 0.64);
+    --c-surface-strong: rgba(34, 10, 5, 0.84);
+    --c-border: rgba(214, 184, 168, 0.18);
+    --c-accent: #E4C17B;
+    --c-accent-bright: #F2D69B;
+    --c-secondary: #D4A99A;
     --c-gold: #C9A45C;
-    --c-text: #F4F6FF;
-    --c-muted: #a4accb;
+    --c-text: #F4F2EC;
+    --c-muted: #CBB9B0;
     --c-transparent: transparent;
 
     --color-header-bg: var(--c-header-bg);
@@ -88,19 +83,53 @@
 
   html {
     scroll-behavior: smooth;
+    background-color: var(--c-background);
   }
 
   body {
+    position: relative;
+    isolation: isolate;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     font-size: var(--font-size-paragraph);
     line-height: 1.6;
     color: var(--c-muted);
-    background: var(--color-site-bg);
-    background-color: var(--c-background);
-    background-attachment: fixed;
+    background-color: transparent;
     min-height: 100vh;
     padding-block-end: 15vh;
     overflow-x: hidden;
+  }
+
+  /* Fixed viewport background image so content smoothly scrolls over it */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background-color: var(--c-background);
+    background-image: url('../images/background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    transform: translateZ(0);
+  }
+
+  /* Soft atmospheric vignette for readability without hiding the silk wave or radial glow */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 80% 70% at 78% 44%, transparent 25%, rgba(24, 5, 2, 0.28) 100%),
+      linear-gradient(180deg, rgba(24, 5, 2, 0.22) 0%, rgba(38, 9, 3, 0.04) 48%, rgba(24, 5, 2, 0.34) 100%);
+  }
+
+  @media (max-aspect-ratio: 4 / 5) {
+    body::before {
+      background-position: 22% 65%;
+    }
   }
 
   body.menu-open {
@@ -156,14 +185,15 @@
     background: var(--color-header-bg);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(168, 154, 255, 0.12);
-    box-shadow: 0 4px 24px rgba(4, 5, 32, 0.4);
+    border-bottom: 1px solid rgba(214, 184, 168, 0.14);
+    box-shadow: 0 4px 24px rgba(18, 4, 1, 0.45);
     transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
   }
 
   .topnav--scrolled {
-    border-bottom-color: rgba(123, 231, 223, 0.22);
-    box-shadow: 0 8px 32px rgba(4, 5, 32, 0.65);
+    background: rgba(34, 8, 3, 0.9);
+    border-bottom-color: rgba(228, 193, 123, 0.25);
+    box-shadow: 0 8px 32px rgba(16, 3, 1, 0.7);
   }
 
   .topnav__wrapper {
@@ -203,8 +233,8 @@
     justify-content: center;
     width: 44px;
     height: 44px;
-    background: rgba(168, 154, 255, 0.08);
-    border: 1px solid rgba(168, 154, 255, 0.22);
+    background: rgba(214, 184, 168, 0.08);
+    border: 1px solid rgba(214, 184, 168, 0.22);
     border-radius: 8px;
     cursor: pointer;
     padding: 0;
@@ -214,9 +244,9 @@
 
   .topnav__toggle:hover,
   .topnav__toggle:focus-visible {
-    background: rgba(123, 231, 223, 0.12);
+    background: rgba(228, 193, 123, 0.14);
     border-color: var(--c-accent);
-    box-shadow: 0 0 14px rgba(123, 231, 223, 0.25);
+    box-shadow: 0 0 14px rgba(228, 193, 123, 0.25);
     outline: none;
   }
 
@@ -266,20 +296,20 @@
     text-transform: uppercase;
     font-size: var(--fs-header-font);
     color: var(--c-text);
-    background: rgba(168, 154, 255, 0.08);
-    border: 1px solid rgba(123, 231, 223, 0.5);
+    background: rgba(214, 184, 168, 0.08);
+    border: 1px solid rgba(228, 193, 123, 0.45);
     padding: 7px 18px;
     border-radius: 9999px;
-    box-shadow: 0 0 10px rgba(123, 231, 223, 0.1);
+    box-shadow: 0 0 10px rgba(228, 193, 123, 0.08);
     transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
   }
 
   .topnav__cta:hover,
   .topnav__cta:focus-visible {
-    background: var(--c-header-bg);
+    background: rgba(228, 193, 123, 0.14);
     color: var(--c-accent);
     border-color: var(--c-accent);
-    box-shadow: 0 0 20px rgba(123, 231, 223, 0.45);
+    box-shadow: 0 0 20px rgba(228, 193, 123, 0.35);
     transform: translateY(-1px);
     outline: none;
   }
@@ -296,11 +326,11 @@
       left: 0;
       right: 0;
       width: 100%;
-      background: linear-gradient(180deg, rgba(8, 12, 40, 0.98) 0%, rgba(4, 5, 32, 0.98) 100%);
+      background: linear-gradient(180deg, rgba(46, 14, 7, 0.97) 0%, rgba(32, 8, 3, 0.98) 100%);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(123, 231, 223, 0.25);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+      border-bottom: 1px solid rgba(228, 193, 123, 0.22);
+      box-shadow: 0 20px 40px rgba(14, 3, 1, 0.75);
       padding: 1.25rem 1.25rem 1.75rem;
       display: flex;
       flex-direction: column;
@@ -353,7 +383,7 @@
     .topnav__link:hover,
     .topnav__link:focus-visible,
     .topnav__link--active {
-      background: rgba(123, 231, 223, 0.1);
+      background: rgba(228, 193, 123, 0.12);
       color: var(--c-accent);
       padding-left: 1.25rem;
       outline: none;
@@ -362,7 +392,7 @@
     .topnav__actions {
       width: 100%;
       padding-top: 0.75rem;
-      border-top: 1px solid rgba(168, 154, 255, 0.15);
+      border-top: 1px solid rgba(214, 184, 168, 0.15);
     }
 
     .topnav__cta {
@@ -377,7 +407,7 @@
       inset: 0;
       top: 0;
       z-index: -1;
-      background: rgba(4, 5, 32, 0.65);
+      background: rgba(26, 6, 2, 0.72);
       backdrop-filter: blur(4px);
       -webkit-backdrop-filter: blur(4px);
       opacity: 0;
@@ -441,7 +471,7 @@
     .topnav__link:focus-visible,
     .topnav__link--active {
       color: var(--c-accent);
-      text-shadow: 0 0 12px rgba(123, 231, 223, 0.4);
+      text-shadow: 0 0 12px rgba(228, 193, 123, 0.35);
       outline: none;
     }
 
@@ -468,6 +498,67 @@
       align-items: center;
     }
   }
+
+  /* Shared Status Badge Pill */
+  .hero__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 6px 14px;
+    background: rgba(46, 15, 9, 0.65);
+    border: 1px solid rgba(214, 184, 168, 0.22);
+    border-radius: 9999px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 16px rgba(16, 3, 1, 0.35);
+  }
+
+  .hero__badge-pulse {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero__badge-pulse::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    background: var(--c-accent);
+    opacity: 0.5;
+    animation: pulseRadar 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  .hero__badge-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--c-accent);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--c-accent);
+  }
+
+  .hero__badge-text {
+    font-size: var(--fs-14);
+    font-weight: 500;
+    color: var(--c-text);
+    letter-spacing: 0.02em;
+  }
+
+  @keyframes pulseRadar {
+    0% {
+      transform: scale(0.8);
+      opacity: 0.8;
+    }
+    100% {
+      transform: scale(2.4);
+      opacity: 0;
+    }
+  }
+}
 
 @layer utility {
   .visually-hidden:not(:focus, :active) {
@@ -497,5 +588,4 @@
     outline: 2px solid var(--c-accent);
     outline-offset: 3px;
   }
-}
 }
