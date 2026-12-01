@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog · joyy_dev · Flutter Engineering & Thoughts</title>
+    <meta name="description" content="Practical writing about Flutter, mobile app architecture, state management, UI engineering, and app development lessons.">
+    <title>Blog · joyy_dev · Flutter Engineering &amp; Notes</title>
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/blog.css">
@@ -11,7 +12,7 @@
     <script src="../assets/js/blog.js" defer></script>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
 </head>
-<body>
+<body data-page="blog">
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
 
     <header class="topnav" id="header">
@@ -61,91 +62,98 @@
         <div class="topnav__backdrop" aria-hidden="true"></div>
     </header>
 
-    <main id="main">
-        <div class="wrapper">
-            <header class="blog-hero">
-                <div class="hero__badge" style="display: inline-flex; margin-bottom: 1rem;">
-                    <span class="hero__badge-pulse" aria-hidden="true">
-                        <span class="hero__badge-dot"></span>
-                    </span>
-                    <span class="hero__badge-text">Writings & Technical Guides</span>
-                </div>
-                <h1 class="blog-hero__title">Thoughts on Flutter & Mobile Engineering</h1>
-                <p class="blog-hero__subtitle">
-                    Practical architecture tutorials, state management tradeoffs, and hands-on retrospectives from building real-world Flutter apps.
-                </p>
-            </header>
+    <main id="main" class="page-main">
+        <section class="wrapper page-hero">
+            <span class="eyebrow">The blog</span>
+            <h1>Learning in public, <span class="gradient-text">one build at a time.</span></h1>
+            <p>Notes on Flutter, state management, project structure, UI decisions, and the practical lessons that come from building real apps.</p>
+        </section>
 
-            <section class="blog-grid">
-                
+        <section class="wrapper blog-section">
+            <div class="blog-toolbar">
+                <label class="blog-search-wrap">
+                    <span class="visually-hidden">Search blog posts</span>
+                    <input id="blogSearch" type="search" placeholder="Search articles or topics…" autocomplete="off">
+                </label>
+                <div class="blog-filters" role="group" aria-label="Filter blog posts">
+                    <button type="button" class="blog-filter active" data-blog-filter="all" aria-pressed="true">All posts</button>
+                    <button type="button" class="blog-filter" data-blog-filter="architecture" aria-pressed="false">Architecture</button>
+                    <button type="button" class="blog-filter" data-blog-filter="state-management" aria-pressed="false">State management</button>
+                    <button type="button" class="blog-filter" data-blog-filter="ui" aria-pressed="false">UI / workflow</button>
+                </div>
+            </div>
+
+            <div class="blog-grid" id="blogGrid">
                 <!-- Article 1: Flutter Project Structure -->
-                <article class="blog-card">
-                    <div class="blog-card__media">
-                        <img src="../assets/images/blog/flutter-project-structure.webp" alt="Flutter project structure article thumbnail" class="blog-card__img">
+                <article class="blog-card" data-blog-card data-category="architecture" data-search="how to structure a scalable flutter project in 2026 feature-first folder architecture shared widgets models services flutter notes architecture">
+                    <div class="blog-card-art flutter-art">
+                        <span class="blog-art-label">Flutter notes</span>
+                        <span class="blog-art-title">How to structure a scalable Flutter project</span>
+                        <span class="blog-art-token" aria-hidden="true">{ }</span>
                     </div>
-                    <div class="blog-card__body">
-                        <div class="blog-card__meta">
-                            <span class="blog-card__category">Architecture</span>
-                            <span>•</span>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span class="draft-label">Architecture</span>
+                            <span class="dot" aria-hidden="true"></span>
                             <span>8 min read</span>
                         </div>
-                        <h2 class="blog-card__title">How to Structure a Scalable Flutter Project in 2026</h2>
-                        <p class="blog-card__desc">
-                            A battle-tested folder architecture balancing feature modularity with clean layer separation for apps that scale effortlessly.
-                        </p>
-                        <a href="flutter-project-structure/index.html" class="blog-card__link">
-                            <span>Read article</span>
-                            <span>→</span>
-                        </a>
+                        <h2><a href="flutter-project-structure/index.html">How to Structure a Scalable Flutter Project in 2026</a></h2>
+                        <p>A battle-tested folder architecture balancing feature modularity with clean layer separation for apps that scale effortlessly.</p>
+                        <a class="blog-card-link" href="flutter-project-structure/index.html">Read article <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
 
                 <!-- Article 2: Flutter State Management -->
-                <article class="blog-card">
-                    <div class="blog-card__media">
-                        <img src="../assets/images/blog/flutter-state-management.webp" alt="Flutter state management article thumbnail" class="blog-card__img">
+                <article class="blog-card" data-blog-card data-category="state-management" data-search="state management in flutter a pragmatic comparison riverpod bloc provider testability flutter state management">
+                    <div class="blog-card-art state-art">
+                        <span class="blog-art-label">State management</span>
+                        <span class="blog-art-title">State management in Flutter: a comparison</span>
+                        <span class="blog-art-token" aria-hidden="true">{ }</span>
                     </div>
-                    <div class="blog-card__body">
-                        <div class="blog-card__meta">
-                            <span class="blog-card__category">State Management</span>
-                            <span>•</span>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span class="draft-label">State management</span>
+                            <span class="dot" aria-hidden="true"></span>
                             <span>11 min read</span>
                         </div>
-                        <h2 class="blog-card__title">State Management in Flutter: A Pragmatic Comparison</h2>
-                        <p class="blog-card__desc">
-                            Choosing between Riverpod, BLoC, and Provider without falling into dogma. Real tradeoffs, testability, and code examples.
-                        </p>
-                        <a href="flutter-state-management/index.html" class="blog-card__link">
-                            <span>Read article</span>
-                            <span>→</span>
-                        </a>
+                        <h2><a href="flutter-state-management/index.html">State Management in Flutter: A Pragmatic Comparison</a></h2>
+                        <p>Choosing between Riverpod, BLoC, and Provider without falling into dogma. Real tradeoffs, testability, and code examples.</p>
+                        <a class="blog-card-link" href="flutter-state-management/index.html">Read article <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
 
                 <!-- Article 3: Lessons from Building Taskify -->
-                <article class="blog-card">
-                    <div class="blog-card__media">
-                        <img src="../assets/images/projects/taskify.webp" alt="Taskify app screenshot" class="blog-card__img">
+                <article class="blog-card" data-blog-card data-category="ui" data-search="5 hard-earned lessons from building taskify gesture physics 60fps rendering offline local caching ux micro-interactions ui workflow case study">
+                    <div class="blog-card-art workflow-art">
+                        <span class="blog-art-label">Build workflow</span>
+                        <span class="blog-art-title">5 hard-earned lessons from building Taskify</span>
+                        <span class="blog-art-token" aria-hidden="true">{ }</span>
                     </div>
-                    <div class="blog-card__body">
-                        <div class="blog-card__meta">
-                            <span class="blog-card__category">Case Study</span>
-                            <span>•</span>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span class="draft-label">UI / Case study</span>
+                            <span class="dot" aria-hidden="true"></span>
                             <span>6 min read</span>
                         </div>
-                        <h2 class="blog-card__title">5 Hard-Earned Lessons from Building Taskify</h2>
-                        <p class="blog-card__desc">
-                            Insights on gesture physics, 60fps rendering, offline local caching, and why UX micro-interactions define app retention.
-                        </p>
-                        <a href="lessons-from-building-taskify/index.html" class="blog-card__link">
-                            <span>Read article</span>
-                            <span>→</span>
-                        </a>
+                        <h2><a href="lessons-from-building-taskify/index.html">5 Hard-Earned Lessons from Building Taskify</a></h2>
+                        <p>Insights on gesture physics, 60fps rendering, offline local caching, and why UX micro-interactions define app retention.</p>
+                        <a class="blog-card-link" href="lessons-from-building-taskify/index.html">Read article <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
+            </div>
 
-            </section>
-        </div>
+            <div id="blogEmpty" class="blog-empty" role="status" aria-live="polite">No matching articles yet. Try another keyword or category.</div>
+        </section>
+
+        <section class="wrapper cta-section">
+            <div class="cta-band">
+                <div>
+                    <h2>Have a topic you’d like me to cover?</h2>
+                    <p>Send a question or suggest a topic for a future Flutter article.</p>
+                </div>
+                <a class="button button-primary" href="../contact.html">Suggest a topic <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
