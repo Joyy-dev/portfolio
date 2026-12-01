@@ -1592,6 +1592,24 @@
   box-shadow: 0 24px 56px rgba(14, 3, 1, 0.62), 0 0 24px rgba(228, 193, 123, 0.08);
 }
 
+.home-cta__author {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 660px;
+}
+
+.home-cta__avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 18%;
+  border: 2px solid rgba(228, 193, 123, 0.65);
+  box-shadow: 0 8px 24px rgba(14, 3, 1, 0.5);
+  flex-shrink: 0;
+}
+
 .home-cta__content {
   display: flex;
   flex-direction: column;
@@ -1626,6 +1644,16 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 1.5rem;
+  }
+
+  .home-cta__author {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .home-cta__avatar {
+    width: 56px;
+    height: 56px;
   }
 
   .home-cta__btn {

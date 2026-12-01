@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Flutter projects by joyy_dev, including LocalFixers, Workout Tracker, Tixora, Taskify, and GS Analyzer.">
     <title>Projects · joyy_dev · Flutter Applications</title>
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/responsive.css">
@@ -11,7 +12,7 @@
     <script src="../assets/js/projects.js" defer></script>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
 </head>
-<body>
+<body data-page="projects">
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
 
     <header class="topnav" id="header">
@@ -61,142 +62,261 @@
         <div class="topnav__backdrop" aria-hidden="true"></div>
     </header>
 
-    <main id="main">
-        <div class="wrapper">
-            <header class="projects-hero">
-                <div class="hero__badge" style="display: inline-flex; margin-bottom: 1rem;">
-                    <span class="hero__badge-pulse" aria-hidden="true">
-                        <span class="hero__badge-dot"></span>
-                    </span>
-                    <span class="hero__badge-text">Showcase · Mobile Applications</span>
-                </div>
-                <h1 class="projects-hero__title">Featured Mobile Projects</h1>
-                <p class="projects-hero__subtitle">
-                    A curated selection of cross-platform apps built with Flutter, focusing on performance, clean state flow, and polished UX.
-                </p>
+    <main id="main" class="page-main">
+        <section class="wrapper page-hero">
+            <span class="eyebrow">Selected work</span>
+            <h1>Flutter projects built with <span class="gradient-text">purpose.</span></h1>
+            <p>Explore apps and interface experiments across service booking, fitness, events, productivity, and developer tools. Project notes distinguish completed work from in-progress ideas.</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="https://github.com/Joyy-dev" target="_blank" rel="noopener noreferrer">Browse GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+                <a class="button button-ghost" href="../contact.html">Discuss a project <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </section>
 
-                <!-- Filter Controls -->
-                <div class="projects-filter">
-                    <button class="projects-filter__btn is-active" data-filter="all">All Projects</button>
-                    <button class="projects-filter__btn" data-filter="flutter">Flutter</button>
-                    <button class="projects-filter__btn" data-filter="firebase">Firebase</button>
-                    <button class="projects-filter__btn" data-filter="tool">Tools & Analytics</button>
-                </div>
-            </header>
+        <section class="wrapper projects-section">
+            <div class="filters" role="group" aria-label="Filter projects">
+                <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All work</button>
+                <button type="button" class="filter-btn" data-filter="services" aria-pressed="false">Services</button>
+                <button type="button" class="filter-btn" data-filter="health" aria-pressed="false">Health</button>
+                <button type="button" class="filter-btn" data-filter="productivity" aria-pressed="false">Productivity</button>
+                <button type="button" class="filter-btn" data-filter="ui" aria-pressed="false">UI / Tools</button>
+            </div>
 
-            <!-- Projects Grid -->
-            <section class="projects-grid">
-                
+            <div class="project-grid" id="projectGrid">
                 <!-- 1. LocalFixers -->
-                <article class="project-card" data-category="flutter firebase">
-                    <div class="project-card__media">
-                        <img src="../assets/images/projects/localfixers.webp" alt="LocalFixers App preview" class="project-card__img">
-                    </div>
-                    <div class="project-card__body">
-                        <div class="project-card__tags">
-                            <span class="project-tag">Flutter</span>
-                            <span class="project-tag">Firebase</span>
-                            <span class="project-tag">Geolocation</span>
+                <article class="project-card" data-category="services" data-project="localfixers">
+                    <div class="project-visual">
+                        <span class="visual-label"><i></i> Service marketplace</span>
+                        <div class="mini-window wide" aria-hidden="true">
+                            <div class="window-top"><span>LOCALFIXERS / EXPLORE</span><span class="window-dots"><i></i><i></i><i></i></span></div>
+                            <div class="mini-title">Find help for your next task</div>
+                            <div class="mini-sub">Trusted local professionals, all in one place.</div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">⌂</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar bright" style="width:68%"></div>
+                                    <div class="mini-bar" style="width:43%"></div>
+                                </div>
+                                <span class="mini-pill">Available</span>
+                            </div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">✦</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar" style="width:72%"></div>
+                                    <div class="mini-bar" style="width:48%"></div>
+                                </div>
+                                <span class="mini-pill">Book</span>
+                            </div>
                         </div>
-                        <h2 class="project-card__title">LocalFixers</h2>
-                        <p class="project-card__desc">
-                            On-demand home services booking platform connecting homeowners with vetted local technicians in real-time.
-                        </p>
-                        <a href="localfixers.html" class="project-card__link">
-                            <span>Read case study</span>
-                            <span>→</span>
-                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Services</span>
+                            <span class="project-status">Featured</span>
+                        </div>
+                        <h2>LocalFixers</h2>
+                        <p>A service-booking app concept designed to connect people with local professionals through a straightforward flow.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Provider</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                        <button type="button" class="project-link" data-open-project="localfixers">Explore project <span aria-hidden="true">→</span></button>
                     </div>
                 </article>
 
                 <!-- 2. Workout Tracker -->
-                <article class="project-card" data-category="flutter">
-                    <div class="project-card__media">
-                        <img src="../assets/images/projects/workout-tracker.webp" alt="Workout Tracker preview" class="project-card__img">
-                    </div>
-                    <div class="project-card__body">
-                        <div class="project-card__tags">
-                            <span class="project-tag">Flutter</span>
-                            <span class="project-tag">Offline-First</span>
-                            <span class="project-tag">Hive DB</span>
+                <article class="project-card" data-category="health" data-project="workout">
+                    <div class="project-visual workout-visual">
+                        <span class="visual-label"><i></i> Fitness tracking</span>
+                        <div class="mini-window" aria-hidden="true">
+                            <div class="window-top"><span>MY ACTIVITY</span><span class="window-dots"><i></i><i></i><i></i></span></div>
+                            <div class="mini-title">Your weekly movement</div>
+                            <div class="mini-sub">Consistency makes the difference.</div>
+                            <div class="workout-chart">
+                                <i style="height:28%"></i>
+                                <i style="height:57%"></i>
+                                <i style="height:40%"></i>
+                                <i style="height:80%"></i>
+                                <i style="height:54%"></i>
+                                <i style="height:92%"></i>
+                                <i style="height:68%"></i>
+                            </div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">↗</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar bright" style="width:60%"></div>
+                                    <div class="mini-bar" style="width:37%"></div>
+                                </div>
+                                <span class="mini-pill">History</span>
+                            </div>
                         </div>
-                        <h2 class="project-card__title">Workout Tracker</h2>
-                        <p class="project-card__desc">
-                            Intuitive workout logging companion with routine planning, superset tracking, and interactive progress analytics.
-                        </p>
-                        <a href="workout-tracker.html" class="project-card__link">
-                            <span>Read case study</span>
-                            <span>→</span>
-                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Health &amp; fitness</span>
+                            <span class="project-status">App project</span>
+                        </div>
+                        <h2>Workout Tracker</h2>
+                        <p>A fitness app with profile data, workout history, and charts to review progress over daily, monthly, and yearly views.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Provider</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">fl_chart</span>
+                        </div>
+                        <button type="button" class="project-link" data-open-project="workout">Explore project <span aria-hidden="true">→</span></button>
                     </div>
                 </article>
 
                 <!-- 3. Tixora -->
-                <article class="project-card" data-category="flutter firebase">
-                    <div class="project-card__media">
-                        <img src="../assets/images/projects/tixora.webp" alt="Tixora App preview" class="project-card__img">
-                    </div>
-                    <div class="project-card__body">
-                        <div class="project-card__tags">
-                            <span class="project-tag">Flutter</span>
-                            <span class="project-tag">Stripe</span>
-                            <span class="project-tag">QR Tickets</span>
+                <article class="project-card" data-category="ui" data-project="tixora">
+                    <div class="project-visual event-visual">
+                        <span class="visual-label"><i></i> Events experience</span>
+                        <div class="mini-window" aria-hidden="true">
+                            <div class="window-top"><span>TIXORA / DISCOVER</span><span class="window-dots"><i></i><i></i><i></i></span></div>
+                            <div class="event-poster">
+                                <div class="poster-art"></div>
+                                <div class="poster-copy">
+                                    <b>Make room for a new experience.</b>
+                                    <small>Explore events and what’s happening around you.</small>
+                                    <span class="poster-tag">DISCOVER EVENTS ↗</span>
+                                </div>
+                            </div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">✦</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar" style="width:76%"></div>
+                                    <div class="mini-bar bright" style="width:48%"></div>
+                                </div>
+                            </div>
                         </div>
-                        <h2 class="project-card__title">Tixora</h2>
-                        <p class="project-card__desc">
-                            Event discovery and frictionless mobile ticketing platform with real-time seat reservation and digital pass wallet.
-                        </p>
-                        <a href="tixora.html" class="project-card__link">
-                            <span>Read case study</span>
-                            <span>→</span>
-                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Events &amp; discovery</span>
+                            <span class="project-status">App concept</span>
+                        </div>
+                        <h2>Tixora</h2>
+                        <p>An event-focused mobile experience exploring a distinctive dark visual identity and authentication-driven app flows.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase Auth</span>
+                            <span class="tech-tag">Notifications</span>
+                        </div>
+                        <button type="button" class="project-link" data-open-project="tixora">Explore project <span aria-hidden="true">→</span></button>
                     </div>
                 </article>
 
                 <!-- 4. Taskify -->
-                <article class="project-card" data-category="flutter">
-                    <div class="project-card__media">
-                        <img src="../assets/images/projects/taskify.webp" alt="Taskify App preview" class="project-card__img">
-                    </div>
-                    <div class="project-card__body">
-                        <div class="project-card__tags">
-                            <span class="project-tag">Flutter</span>
-                            <span class="project-tag">Riverpod</span>
-                            <span class="project-tag">Productivity</span>
+                <article class="project-card" data-category="productivity" data-project="taskify">
+                    <div class="project-visual task-visual">
+                        <span class="visual-label"><i></i> Task management</span>
+                        <div class="mini-window" aria-hidden="true">
+                            <div class="window-top"><span>TASKIFY / MY TASKS</span><span class="window-dots"><i></i><i></i><i></i></span></div>
+                            <div class="mini-title">Make space for what matters.</div>
+                            <div class="mini-sub">A little structure goes a long way.</div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">✓</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar bright" style="width:65%"></div>
+                                    <div class="mini-bar" style="width:42%"></div>
+                                </div>
+                                <span class="mini-pill">Today</span>
+                            </div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">◷</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar" style="width:72%"></div>
+                                    <div class="mini-bar" style="width:50%"></div>
+                                </div>
+                            </div>
+                            <div class="task-progress"><i></i></div>
                         </div>
-                        <h2 class="project-card__title">Taskify</h2>
-                        <p class="project-card__desc">
-                            Focused task management app with smart reminders, priority matrices, and fluid micro-interactions.
-                        </p>
-                        <a href="taskify.html" class="project-card__link">
-                            <span>Read case study</span>
-                            <span>→</span>
-                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Productivity</span>
+                            <span class="project-status">In progress</span>
+                        </div>
+                        <h2>Taskify</h2>
+                        <p>A task-management app concept with categories, priorities, due dates, and preferences for dark and light themes.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">GetX</span>
+                            <span class="tech-tag">GetStorage</span>
+                        </div>
+                        <button type="button" class="project-link" data-open-project="taskify">Explore project <span aria-hidden="true">→</span></button>
                     </div>
                 </article>
 
                 <!-- 5. GS Analyzer -->
-                <article class="project-card" data-category="tool flutter">
-                    <div class="project-card__media">
-                        <img src="../assets/images/projects/gs-analyzer.webp" alt="GS Analyzer preview" class="project-card__img">
-                    </div>
-                    <div class="project-card__body">
-                        <div class="project-card__tags">
-                            <span class="project-tag">Flutter Desktop / Web</span>
-                            <span class="project-tag">Google Sheets API</span>
-                            <span class="project-tag">Data Viz</span>
+                <article class="project-card" data-category="ui" data-project="gs-analyzer">
+                    <div class="project-visual analyzer-visual">
+                        <span class="visual-label"><i></i> Desktop dashboard UI</span>
+                        <div class="mini-window wide" aria-hidden="true">
+                            <div class="window-top"><span>GS ANALYZER / SYSTEM OVERVIEW</span><span class="window-dots"><i></i><i></i><i></i></span></div>
+                            <div class="metrics-row">
+                                <div class="metric"><small>CPU LOAD</small><b>42%</b></div>
+                                <div class="metric"><small>MEMORY</small><b>68%</b></div>
+                                <div class="metric"><small>THERMAL</small><b>68°</b></div>
+                            </div>
+                            <div class="mini-row">
+                                <span class="mini-avatar">⌘</span>
+                                <div style="flex:1">
+                                    <div class="mini-bar bright" style="width:78%"></div>
+                                    <div class="mini-bar" style="width:49%"></div>
+                                </div>
+                                <span class="mini-pill">STABLE</span>
+                            </div>
                         </div>
-                        <h2 class="project-card__title">GS Analyzer</h2>
-                        <p class="project-card__desc">
-                            Lightweight data analytics dashboard that syncs live with Google Sheets to visualize trends and anomalies.
-                        </p>
-                        <a href="gs-analyzer.html" class="project-card__link">
-                            <span>Read case study</span>
-                            <span>→</span>
-                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">UI / Developer tools</span>
+                            <span class="project-status">UI build</span>
+                        </div>
+                        <h2>GS Analyzer</h2>
+                        <p>A system-monitoring dashboard UI with resource summaries, process exploration, thermal sensors, and configurable themes.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Riverpod</span>
+                            <span class="tech-tag">ThemeExtension</span>
+                        </div>
+                        <button type="button" class="project-link" data-open-project="gs-analyzer">Explore project <span aria-hidden="true">→</span></button>
                     </div>
                 </article>
+            </div>
 
+            <div class="no-results" id="noResults" role="status">No projects in this category yet. Try another filter.</div>
+        </section>
+
+        <section class="wrapper cta-section">
+            <div class="cta-band">
+                <div>
+                    <h2>Want to build something together?</h2>
+                    <p>Tell me what you’re working on and what kind of help you need.</p>
+                </div>
+                <a class="button button-primary" href="../contact.html">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <div aria-hidden="true" class="dialog-backdrop" id="projectDialog" role="presentation">
+            <section aria-describedby="dialogDescription" aria-labelledby="dialogTitle" aria-modal="true" class="dialog" role="dialog">
+                <div class="dialog-top">
+                    <div>
+                        <div class="dialog-kicker" id="dialogKicker">Project details</div>
+                        <h3 id="dialogTitle">Project title</h3>
+                    </div>
+                    <button type="button" aria-label="Close project details" class="dialog-close" id="dialogClose">×</button>
+                </div>
+                <p id="dialogDescription"></p>
+                <div class="dialog-stack" id="dialogStack"></div>
+                <div class="dialog-actions">
+                    <a class="button button-primary" href="https://github.com/Joyy-dev" id="dialogLink" rel="noopener noreferrer" target="_blank">Explore on GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+                    <a class="button button-ghost" href="localfixers.html" id="dialogCaseStudy">Read case study <span class="arrow" aria-hidden="true">→</span></a>
+                    <button type="button" class="button button-ghost" id="dialogDone">Close details</button>
+                </div>
             </section>
         </div>
     </main>
